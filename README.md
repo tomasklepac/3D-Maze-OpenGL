@@ -3,6 +3,15 @@
 A retro-style 3D maze game inspired by Wolfenstein 3D, built using C#, OpenTK, and modern OpenGL (core profile 3.3).  
 This semester project was created for the "Základy počítačové grafiky" (Fundamentals of Computer Graphics) course at the University of West Bohemia.
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/02442b74-e3bc-464f-9503-c71c97f2e1f0" width="800">
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4b0ad16b-05ed-46b1-91d3-86843a170ff2" width="800">
+</p>
+
+
 ## 🎮 Features
 
 - First-person camera with smooth mouse and keyboard controls  
