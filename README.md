@@ -12,7 +12,7 @@ This semester project was created for the "Základy počítačové grafiky" (Fun
 </p>
 
 
-## 🎮 Features
+## Features
 
 - First-person camera with smooth mouse and keyboard controls  
 - Collision detection with static walls  
@@ -25,13 +25,13 @@ This semester project was created for the "Základy počítačové grafiky" (Fun
 - Interactive doors and hidden passages  
 - Real-time minimap in the corner with smooth player tracking  
 
-## 🛠️ Built With
+## Built With
 
 - [.NET 8](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)  
 - [OpenTK](https://opentk.net/) - OpenGL bindings for C#  
 - [StbImageSharp](https://github.com/StbSharp/StbImageSharp) - Image loading library  
 
-## 🖥️ How to Run
+## How to Run
 
 ### Download
 
@@ -60,14 +60,14 @@ A ready-to-run Windows build is on the [Releases page](https://github.com/tomask
 | Mouse    | Look around               |
 | `Esc`    | Exit the game             |
 
-## 📝 Notes
+## Notes
 
 - The OpenGL code follows the **core profile 3.3**, avoiding deprecated fixed-function pipeline.  
 - Shaders are written manually for lighting, normal mapping, and fake displacement.  
 - The maze map is loaded from a plain text file (`map.txt`).  
 - Assets are either free, public domain, or original.
 
-## 📌 TODO (Optional Future Enhancements)
+## TODO (Optional Future Enhancements)
 
 - Sound effects and ambient music  
 - Basic enemy AI  
@@ -75,14 +75,14 @@ A ready-to-run Windows build is on the [Releases page](https://github.com/tomask
 - In-game menu and HUD  
 - Save/load system
 
-## 👨‍💻 Author
+## Author
 
 Created by **Tomáš Klepač**  
 University of West Bohemia (ZČU), Faculty of Applied Sciences  
 Course: KIV/ZPG - Fundamentals of Computer Graphics  
 Academic Year: 2024/2025
 
-## 📚 License
+## License
 
 This project is intended for educational use.  
 You may use or modify it freely for learning or non-commercial purposes.
