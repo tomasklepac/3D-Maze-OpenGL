@@ -1,4 +1,4 @@
-# 3D Maze – OpenGL Game
+# 3D Maze - OpenGL Game
 
 A retro-style 3D maze game inspired by Wolfenstein 3D, built using C#, OpenTK, and modern OpenGL (core profile 3.3).  
 This semester project was created for the "Základy počítačové grafiky" (Fundamentals of Computer Graphics) course at the University of West Bohemia.
@@ -28,8 +28,8 @@ This semester project was created for the "Základy počítačové grafiky" (Fun
 ## 🛠️ Built With
 
 - [.NET 8](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)  
-- [OpenTK](https://opentk.net/) – OpenGL bindings for C#  
-- [StbImageSharp](https://github.com/StbSharp/StbImageSharp) – Image loading library  
+- [OpenTK](https://opentk.net/) - OpenGL bindings for C#  
+- [StbImageSharp](https://github.com/StbSharp/StbImageSharp) - Image loading library  
 
 ## 🖥️ How to Run
 
@@ -79,7 +79,7 @@ A ready-to-run Windows build is on the [Releases page](https://github.com/tomask
 
 Created by **Tomáš Klepač**  
 University of West Bohemia (ZČU), Faculty of Applied Sciences  
-Course: KIV/ZPG – Fundamentals of Computer Graphics  
+Course: KIV/ZPG - Fundamentals of Computer Graphics  
 Academic Year: 2024/2025
 
 ## 📚 License
