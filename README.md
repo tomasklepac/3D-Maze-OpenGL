@@ -27,16 +27,22 @@ This semester project was created for the "Základy počítačové grafiky" (Fun
 
 ## 🛠️ Built With
 
-- [.NET 7](https://dotnet.microsoft.com/en-us/download/dotnet/7.0)  
+- [.NET 8](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)  
 - [OpenTK](https://opentk.net/) – OpenGL bindings for C#  
 - [StbImageSharp](https://github.com/StbSharp/StbImageSharp) – Image loading library  
 
 ## 🖥️ How to Run
 
+### Download
+
+A ready-to-run Windows build is on the [Releases page](https://github.com/tomasklepac/3D-Maze-OpenGL/releases/latest). Unzip it and run `MazeProject.exe` (requires the [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)).
+
+### Build from source
+
 1. Clone the repository:
 
    ```
-   git clone https://github.com/your-username/3D-Maze-OpenGL.git
+   git clone https://github.com/tomasklepac/3D-Maze-OpenGL.git
    ```
 
 2. Open the solution in **Visual Studio 2022** or newer.
